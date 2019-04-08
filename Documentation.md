@@ -1,1 +1,7 @@
-Welcome to the nodeAPI wiki!
+# Required modules
+
+* http
+* https
+* url
+* string_decoder
+* fs
